@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "clientName": "Pablo Kayos Isaacovich",
+        "phone": "+7-999-111-67-33",
+        "licensePlate": "A123CS777",
+        "carModel": "Daihatsu Hatsune Miku Edition",
+        "serviceType": "Standart",
+        "visitDate": "2025-05-20",
+        "price": 800.0
+    },
+    {
+        "id": 2,
+        "clientName": "Fujivara Takumi Dorifto",
+        "phone": "+7-916-555-44-22",
+        "licensePlate": "M456FG199",
+        "carModel": "Toyota AE 86",
+        "serviceType": "Premium",
+        "visitDate": "2025-05-22",
+        "price": 1500.0
+    },
+    {
+        "id": 3,
+        "clientName": "Amaniy Cripple Depressione",
+        "phone": "+7-903-777-88-99",
+        "licensePlate": "C789UM50",
+        "carModel": "Mazda mx5 Miata",
+        "serviceType": "Interior",
+        "visitDate": "2025-05-25",
+        "price": 2500.0
+    }
+]
